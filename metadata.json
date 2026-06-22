@@ -1,0 +1,6 @@
+{
+  "name": "آکادمی آیلتس عرفان دهقان",
+  "description": "آکادمی تخصصی آمادگی هدفمند و هوشمند آیلتس با رویکرد پرمیوم و مسیرهای شخصیسازی شده",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

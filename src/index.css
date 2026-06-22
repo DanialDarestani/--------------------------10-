@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-navy-dark: #050816;
+  --color-navy-deep: #0A1128;
+  --color-navy-card: #101B3B;
+  --color-navy-light: #1A2955;
+  --color-champagne-light: #F5E6CC;
+  --color-champagne-gold: #CBA55B;
+  --color-champagne-dark: #9F7E3B;
+}
+
+/* Custom Scrollbar for rich premium experience */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050816;
+}
+::-webkit-scrollbar-thumb {
+  background: #101B3B;
+  border-radius: 4px;
+  border: 1px solid #CBA55B;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #CBA55B;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #050816;
+  color: #EDF2F7;
+  overflow-x: hidden;
+}
+
+/* Luxury glowing borders */
+.gold-glow {
+  box-shadow: 0 0 15px rgba(203, 165, 91, 0.15);
+}
+
+.gold-glow-hover:hover {
+  box-shadow: 0 0 25px rgba(203, 165, 91, 0.25);
+}
